@@ -35,7 +35,6 @@ This project demonstrates practical implementation of Python automation, speech 
 * 😂 Tell Jokes
 * 📚 Wikipedia Search
 * ⚡ Fast Command Processing
-* 💻 Cross-Platform Support (Windows/Linux)
 
 ---
 
