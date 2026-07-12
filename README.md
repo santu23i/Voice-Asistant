@@ -87,7 +87,7 @@ Voice-Assistant-YOUTH/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/santu23i/Voice-Asistant-Youth.git
+git clone https://github.com/santosh23i/Voice-Asistant-Youth.git
 cd Voice-Asistant-Youth
 ```
 
