@@ -58,15 +58,26 @@ This project demonstrates practical implementation of Python automation, speech 
 # 📂 Project Structure
 
 ```text
+# 📂 Project Structure
+
+```text
 Voice-Assistant-YOUTH/
 │
 ├── README.md
 ├── requirements.txt
-├── YOUTH.py
-├── assets/
-│   └── (images, icons, audio files)
-└── screenshots/
-    └── voice-assistant.png
+├── YOUTH.py                 # Main application
+├── model.h5                 # Trained AI model
+├── rec.qrc                  # Qt resource file
+├── rec_rc.py                # Generated Qt resource module
+├── scifi.ui                 # PyQt5 UI layout
+├── take a screenshot.png    # Application screenshot
+│
+└── lib/
+    ├── gifloader.gif
+    ├── tuse.png
+    └── exit - Copy.png
+```
+
 ```
 
 ---
