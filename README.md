@@ -35,6 +35,7 @@ This project demonstrates practical implementation of Python automation, speech 
 * 😂 Tell Jokes
 * 📚 Wikipedia Search
 * ⚡ Fast Command Processing
+* 💻 Cross-Platform Support (Windows/Linux)
 
 ---
 
@@ -58,9 +59,6 @@ This project demonstrates practical implementation of Python automation, speech 
 # 📂 Project Structure
 
 ```text
-# 📂 Project Structure
-
-```text
 Voice-Assistant-YOUTH/
 │
 ├── README.md
@@ -76,8 +74,6 @@ Voice-Assistant-YOUTH/
     ├── gifloader.gif
     ├── tuse.png
     └── exit - Copy.png
-```
-
 ```
 
 ---
@@ -97,7 +93,7 @@ Voice-Assistant-YOUTH/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/santosh23i/Voice-Asistant-Youth.git
+git clone https://github.com/santu23i/Voice-Asistant-Youth.git
 cd Voice-Asistant-Youth
 ```
 
