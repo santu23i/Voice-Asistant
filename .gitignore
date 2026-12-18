@@ -1,0 +1,32 @@
+# Environment variables & secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local runtime captures, SQLite databases & downloaded models
+screenshots/
+models/
+data/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

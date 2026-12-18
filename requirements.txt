@@ -1,10 +1,21 @@
-pyttsx3
-SpeechRecognition
-opencv-python
-requests
-wikipedia
-pyjokes
-pywhatkit
-pyautogui
-pywikihow
-PyQt5
+PyQt5>=5.15.9
+python-dotenv>=1.0.0
+google-genai>=1.0.0
+edge-tts>=6.1.0
+piper-tts>=1.2.0
+onnxruntime>=1.19.0
+pygame>=2.5.0; python_version < "3.14"
+pygame-ce>=2.5.0; python_version >= "3.14"
+pyttsx3>=2.90
+SpeechRecognition>=3.13.0
+PyAudio>=0.2.14
+audioop-lts>=0.2.1; python_version >= "3.13"
+opencv-python>=4.8.0
+requests>=2.31.0
+wikipedia>=1.4.0
+pyjokes>=0.6.0
+pywhatkit>=5.4
+pyautogui>=0.9.54
+Pillow>=10.0.0
+pywikihow>=0.1.5
+psutil>=5.9.0

@@ -1,0 +1,254 @@
+/* Option 2: J.A.R.V.I.S. Tactical Core — Dark-Mode Glass HUD */
+
+QFrame#hudCard {
+    background-color: rgba(18, 18, 24, 230);
+    border-radius: 20px;
+    border: 1px solid rgba(34, 211, 238, 70);
+}
+
+QFrame#headerBar {
+    background-color: transparent;
+    border-bottom: 1px solid rgba(34, 211, 238, 42);
+}
+
+QLabel#brandTitle {
+    color: #67e8f9;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+QLabel#stateBadge {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 3px 9px;
+    border-radius: 6px;
+    color: #67e8f9;
+    background-color: rgba(6, 182, 212, 38);
+    border: 1px solid rgba(34, 211, 238, 85);
+}
+
+QLabel#stateBadge[state="idle"] {
+    color: #cbd5e1;
+    background-color: rgba(100, 116, 139, 45);
+    border: 1px solid rgba(148, 163, 184, 75);
+}
+
+QLabel#stateBadge[state="listening"] {
+    color: #67e8f9;
+    background-color: rgba(6, 182, 212, 42);
+    border: 1px solid rgba(34, 211, 238, 110);
+}
+
+QLabel#stateBadge[state="thinking"] {
+    color: #c4b5fd;
+    background-color: rgba(129, 140, 248, 48);
+    border: 1px solid rgba(168, 85, 247, 115);
+}
+
+QLabel#stateBadge[state="speaking"] {
+    color: #6ee7b7;
+    background-color: rgba(16, 185, 129, 45);
+    border: 1px solid rgba(52, 211, 153, 115);
+}
+
+QPushButton#headerBtn, QPushButton#drawerToggleBtn {
+    background-color: rgba(255, 255, 255, 14);
+    border: 1px solid rgba(255, 255, 255, 28);
+    border-radius: 8px;
+    color: #cbd5e1;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+}
+
+QPushButton#headerBtn:hover, QPushButton#drawerToggleBtn:hover {
+    background-color: rgba(34, 211, 238, 45);
+    border-color: rgba(34, 211, 238, 110);
+    color: #ffffff;
+}
+
+QPushButton#closeBtn {
+    background-color: rgba(244, 63, 94, 34);
+    border: 1px solid rgba(251, 113, 133, 75);
+    border-radius: 8px;
+    color: #fda4af;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QPushButton#closeBtn:hover {
+    background-color: rgba(244, 63, 94, 115);
+    color: #ffffff;
+}
+
+QFrame#corePane {
+    background-color: rgba(9, 11, 17, 155);
+    border: 1px solid rgba(34, 211, 238, 55);
+    border-radius: 16px;
+}
+
+QFrame#transcriptPane {
+    background-color: rgba(9, 11, 17, 155);
+    border: 1px solid rgba(255, 255, 255, 28);
+    border-radius: 16px;
+}
+
+QLabel#telemetryText, QLabel#rmsLabel {
+    color: rgba(103, 232, 249, 195);
+    font-family: "Consolas", "JetBrains Mono", monospace;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QLabel#stateCaption {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+QLabel#commsHeader {
+    color: #94a3b8;
+    font-family: "Consolas", "JetBrains Mono", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+QLabel#onlineIndicator {
+    color: #34d399;
+    font-family: "Consolas", "JetBrains Mono", monospace;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+QPushButton#quickPill {
+    background-color: rgba(6, 182, 212, 28);
+    border: 1px solid rgba(34, 211, 238, 70);
+    border-radius: 10px;
+    color: #a5f3fc;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 6px 10px;
+}
+
+QPushButton#quickPill:hover {
+    background-color: rgba(34, 211, 238, 68);
+    border-color: rgba(103, 232, 249, 165);
+    color: #ffffff;
+}
+
+QPushButton#quickPill:disabled {
+    background-color: rgba(148, 163, 184, 18);
+    border-color: rgba(148, 163, 184, 35);
+    color: #64748b;
+}
+
+QScrollArea#chatScroll {
+    background-color: transparent;
+    border: none;
+}
+
+QWidget#chatContainer {
+    background-color: transparent;
+}
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 6px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background: rgba(148, 163, 184, 75);
+    border-radius: 3px;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: rgba(34, 211, 238, 140);
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical,
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    height: 0px;
+    background: transparent;
+}
+
+QLabel#userBubble {
+    background-color: rgba(6, 182, 212, 52);
+    border: 1px solid rgba(34, 211, 238, 95);
+    border-radius: 12px;
+    color: #ecfeff;
+    font-size: 12px;
+    padding: 7px 11px;
+}
+
+QLabel#assistantBubble {
+    background-color: rgba(255, 255, 255, 20);
+    border: 1px solid rgba(255, 255, 255, 34);
+    border-radius: 12px;
+    color: #e2e8f0;
+    font-size: 12px;
+    padding: 7px 11px;
+}
+
+QLabel#systemBubble {
+    background-color: rgba(129, 140, 248, 25);
+    border: 1px solid rgba(129, 140, 248, 60);
+    border-radius: 10px;
+    color: #cbd5e1;
+    font-size: 11px;
+    padding: 5px 9px;
+}
+
+QFrame#inputBar {
+    background-color: rgba(9, 11, 17, 175);
+    border: 1px solid rgba(34, 211, 238, 60);
+    border-radius: 13px;
+}
+
+QLineEdit#commandInput {
+    background-color: transparent;
+    border: none;
+    color: #f8fafc;
+    font-size: 12px;
+    padding: 4px 6px;
+}
+
+QPushButton#micBtn {
+    background-color: rgba(6, 182, 212, 46);
+    border: 1px solid rgba(34, 211, 238, 85);
+    border-radius: 9px;
+    color: #67e8f9;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 10px;
+}
+
+QPushButton#micBtn[muted="true"] {
+    background-color: rgba(100, 116, 139, 45);
+    border-color: rgba(148, 163, 184, 70);
+    color: #94a3b8;
+}
+
+QPushButton#micBtn:hover {
+    background-color: rgba(34, 211, 238, 80);
+    color: #ffffff;
+}
+
+QPushButton#execBtn {
+    background-color: rgba(6, 182, 212, 65);
+    border: 1px solid rgba(34, 211, 238, 110);
+    border-radius: 9px;
+    color: #ecfeff;
+    font-family: "Consolas", "JetBrains Mono", monospace;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 14px;
+}
+
+QPushButton#execBtn:hover {
+    background-color: rgba(34, 211, 238, 120);
+    color: #ffffff;
+}
